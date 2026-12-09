@@ -1,0 +1,86 @@
+@font-face { font-family: 'Lilita One'; src: url(fonts/LilitaOne_400Regular.ttf); font-display: swap; }
+@font-face { font-family: 'Nunito'; font-weight: 600; src: url(fonts/Nunito_600SemiBold.ttf); font-display: swap; }
+@font-face { font-family: 'Nunito'; font-weight: 800; src: url(fonts/Nunito_800ExtraBold.ttf); font-display: swap; }
+
+:root {
+  --night: #2B0F4C;
+  --ink: #2A1240;
+  --ink-soft: #7B5C8E;
+  --pink: #FF2E88;
+  --pink-dark: #D81B6A;
+  --sand: #FFF4E6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font: 600 17px/1.6 Nunito, system-ui, sans-serif;
+  color: var(--ink);
+  background: linear-gradient(#3A1C71 0, #B23A9F 260px, #FF2E88 520px, #FF8A3D 820px, #FFD23F 1100px) no-repeat, #FFD23F;
+}
+
+header { text-align: center; padding: 48px 20px 28px; color: #fff; }
+
+header img {
+  width: 120px;
+  height: 120px;
+  border-radius: 27px;
+  border: 3px solid var(--night);
+  box-shadow: 5px 5px 0 var(--night);
+}
+
+h1 {
+  font: 400 clamp(34px, 8vw, 52px)/1.05 'Lilita One', sans-serif;
+  margin: 20px 0 6px;
+  text-shadow: 3px 3px 0 var(--night), -2px -2px 0 var(--night), 2px -2px 0 var(--night), -2px 2px 0 var(--night);
+}
+
+header p { font-weight: 800; margin: 0; text-shadow: 2px 2px 0 var(--night); }
+
+main {
+  max-width: 680px;
+  margin: 0 auto 32px;
+  padding: 28px 28px 20px;
+  background: var(--sand);
+  border: 3px solid var(--night);
+  border-radius: 24px;
+  box-shadow: 6px 6px 0 var(--night);
+}
+
+@media (max-width: 720px) {
+  main { margin: 0 14px 28px; padding: 22px 20px 14px; }
+}
+
+h2 { font: 400 26px/1.2 'Lilita One', sans-serif; color: var(--pink-dark); margin: 26px 0 8px; }
+h2:first-child { margin-top: 0; }
+
+.lead {
+  font-weight: 800;
+  font-size: 19px;
+  background: #fff;
+  border: 2px solid var(--night);
+  border-radius: 14px;
+  padding: 12px 16px;
+}
+
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+strong { font-weight: 800; }
+a { color: var(--pink-dark); font-weight: 800; }
+.muted { color: var(--ink-soft); }
+
+nav { text-align: center; padding-bottom: 36px; }
+
+nav a {
+  display: inline-block;
+  margin: 0 6px 10px;
+  padding: 10px 18px;
+  color: #fff;
+  text-decoration: none;
+  background: var(--pink);
+  border: 3px solid var(--night);
+  border-radius: 999px;
+  box-shadow: 3px 3px 0 var(--night);
+}
