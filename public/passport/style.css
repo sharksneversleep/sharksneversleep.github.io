@@ -39,6 +39,20 @@ h1 {
 
 header p { font-weight: 800; margin: 0; text-shadow: 2px 2px 0 var(--night); }
 
+.store {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 22px;
+  font: 400 20px/1 'Lilita One', sans-serif;
+  color: #fff;
+  text-decoration: none;
+  background: var(--pink);
+  border: 3px solid var(--night);
+  border-radius: 999px;
+  box-shadow: 4px 4px 0 var(--night);
+}
+.store:hover { background: var(--pink-dark); }
+
 main {
   max-width: 680px;
   margin: 0 auto 32px;

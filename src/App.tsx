@@ -7,25 +7,31 @@ export default function App() {
         <h2 id="apps" className="mb-3 text-sm font-semibold tracking-wide text-neutral-500 uppercase">
           Apps
         </h2>
-        <a
-          href="/passport/"
-          className="flex max-w-md items-center gap-4 rounded-2xl border border-neutral-200 p-4 hover:bg-neutral-50 dark:border-neutral-800 dark:hover:bg-neutral-900"
-        >
-          <img
-            src="/passport/icon.png"
-            alt=""
-            width={64}
-            height={64}
-            className="size-16 shrink-0 rounded-[22%] border border-neutral-200 dark:border-neutral-800"
-          />
+        <div className="flex max-w-md items-center gap-4 rounded-2xl border border-neutral-200 p-4 dark:border-neutral-800">
+          <a href="/passport/" className="shrink-0">
+            <img
+              src="/passport/icon.png"
+              alt=""
+              width={64}
+              height={64}
+              className="size-16 rounded-[22%] border border-neutral-200 dark:border-neutral-800"
+            />
+          </a>
           <span>
-            <span className="block font-semibold">Have You Got Your Passport?</span>
+            <a href="/passport/" className="block font-semibold hover:underline">
+              Have You Got Your Passport?
+            </a>
             <span className="block text-neutral-600 dark:text-neutral-400">
               Snap where you put your passport. Then check the app, not your bag.
             </span>
-            <span className="mt-1 block text-sm text-neutral-500">Coming soon to iPhone</span>
+            <a
+              href="https://apps.apple.com/app/id6844947677"
+              className="mt-2 inline-block rounded-full bg-neutral-900 px-4 py-1.5 text-sm font-medium text-white hover:bg-neutral-700 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200"
+            >
+              Get it on the App Store
+            </a>
           </span>
-        </a>
+        </div>
       </section>
       <a
         href="https://github.com/sharksneversleep"
